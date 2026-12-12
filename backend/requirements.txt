@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+networkx
+google-genai
+python-dotenv
+pydantic>=2

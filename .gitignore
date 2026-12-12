@@ -1,0 +1,47 @@
+﻿# ── Environment / secrets ──────────────────────────────────────────────────────
+# NEVER commit .env files — they contain API keys and secrets
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+.env
+.env.local
+.env.*.local
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.log
+
+# ── Node / frontend ────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS / editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+*.iml
+
+# ── Test / temp artefacts ──────────────────────────────────────────────────────
+backend/test_session_id.txt
+backend/generate_data.py
+test_session_id.txt
+*.log.err
